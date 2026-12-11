@@ -1,37 +1,7 @@
 [
   {
     "id": 1,
-    "title": "הרצאה 1 - סיכום",
-    "filename": "al1.pdf"
-  },
-  {
-    "id": 2,
-    "title": "הרצאה 2 - סיכום",
-    "filename": "al2.pdf"
-  },
-  {
-    "id": 3,
-    "title": "סיכום הרצאות 3-4: אלגוריתמי קירוב",
-    "filename": "al34.pdf"
-  },
-  {
-    "id": 4,
-    "title": "הרצאה 5 - סיכום",
-    "filename": "al5.pdf"
-  },
-  {
-    "id": 6,
-    "title": "סיכום הרצאות 6-7: אלגוריתמי אונליין",
-    "filename": "al67.pdf"
-  },
-  {
-    "id": 8,
-    "title": "הרצאה 8 - אלגוריתמים אקראיים",
-    "filename": "al8.pdf"
-  },
-  {
-    "id": 5,
-    "title": "סיכום הרצאות מלא",
-    "filename": "all.pdf"
+    "title": "סיכום הרצאות ותרגולים",
+    "filename": "allNew.pdf"
   }
 ]
